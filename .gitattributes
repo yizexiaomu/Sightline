@@ -1,0 +1,9 @@
+# Preserve exact resource bytes used by the distributable JAR.
+*.json -text
+*.mcmeta -text
+*.toml text eol=lf
+LICENSE -text
+*.png binary
+*.md text eol=lf
+*.py text eol=lf
+*.csv text eol=lf

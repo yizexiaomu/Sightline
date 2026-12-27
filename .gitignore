@@ -1,0 +1,10 @@
+/.external/
+/build/
+__pycache__/
+*.py[cod]
+*.class
+*.jar
+*.log
+.idea/
+.vscode/
+.DS_Store

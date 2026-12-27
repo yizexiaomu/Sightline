@@ -1,0 +1,223 @@
+{
+  "files": {
+    "120-obf.jar": {
+      "url": "https://piston-data.mojang.com/v1/objects/0c3ec587af28e5a785c0b4a7b8a30f9a8f78f838/client.jar",
+      "sha256": "56b71336d2b4fdffd197f56595b0da93e32a946f78f382a299b8f4b92758bb0f"
+    },
+    "120.txt": {
+      "url": "https://piston-data.mojang.com/v1/objects/6c48521eed01fe2e8ecdadbd5ae348415f3c47da/client.txt",
+      "sha256": "67bfc33ef0c7103f002d6ac134f8eddd3d67e2ce45d266e83816d1a2e2c9b01d"
+    },
+    "fmlcore-1.20.1-47.4.10.jar": {
+      "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlcore/1.20.1-47.4.10/fmlcore-1.20.1-47.4.10.jar",
+      "sha256": "14cbfb1c8037cad687c3195b10f2775c016b0e32a4aab8263b98e98e023020c4"
+    },
+    "fmlloader-1.20.1-47.4.10.jar": {
+      "url": "https://maven.minecraftforge.net/net/minecraftforge/fmlloader/1.20.1-47.4.10/fmlloader-1.20.1-47.4.10.jar",
+      "sha256": "12d27a5d59286ab5fa8cc90cb2c73eb21f4624b765ce2e6408d5e397a6a6699b"
+    },
+    "forge-1.20.1-47.4.10-universal.jar": {
+      "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.10/forge-1.20.1-47.4.10-universal.jar",
+      "sha256": "bb2f67fc423f09c30ac3d83ab629fa5cc6743a0ce1c2febae46602530f17c8f1"
+    },
+    "javafmllanguage-1.20.1-47.4.10.jar": {
+      "url": "https://maven.minecraftforge.net/net/minecraftforge/javafmllanguage/1.20.1-47.4.10/javafmllanguage-1.20.1-47.4.10.jar",
+      "sha256": "d3f6fb3c6e0a569ff475c1f5757406e5aa1ea956fd0c289bba361402b76e4232"
+    },
+    "asm-commons-9.2.jar": {
+      "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-commons/9.2/asm-commons-9.2.jar",
+      "sha256": "be4ce53138a238bb522cd781cf91f3ba5ce2f6ca93ec62d46a162a127225e0a6"
+    },
+    "asm-commons-9.6.jar": {
+      "url": "https://maven.minecraftforge.net/org/ow2/asm/asm-commons/9.6/asm-commons-9.6.jar",
+      "sha256": "7aefd0d5c0901701c69f7513feda765fb6be33af2ce7aa17c5781fc87657c511"
+    },
+    "asm-tree-9.2.jar": {
+      "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-tree/9.2/asm-tree-9.2.jar",
+      "sha256": "aabf9bd23091a4ebfc109c1f3ee7cf3e4b89f6ba2d3f51c5243f16b3cffae011"
+    },
+    "asm-tree-9.6.jar": {
+      "url": "https://maven.minecraftforge.net/org/ow2/asm/asm-tree/9.6/asm-tree-9.6.jar",
+      "sha256": "c43ecf17b539c777e15da7b5b86553b377e2d39a683de6285567d5283888e7ef"
+    },
+    "asm-9.2.jar": {
+      "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm/9.2/asm-9.2.jar",
+      "sha256": "b9d4fe4d71938df38839f0eca42aaaa64cf8b313d678da036f0cb3ca199b47f5"
+    },
+    "asm-9.6.jar": {
+      "url": "https://libraries.minecraft.net/org/ow2/asm/asm/9.6/asm-9.6.jar",
+      "sha256": "3c6fac2424db3d4a853b669f4e3d1d9c3c552235e19a319673f887083c2303a1"
+    },
+    "asm-9.8.jar": {
+      "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm/9.8/asm-9.8.jar",
+      "sha256": "876eab6a83daecad5ca67eb9fcabb063c97b5aeb8cf1fca7a989ecde17522051"
+    },
+    "asm-commons-9.8.jar": {
+      "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar",
+      "sha256": "3301a1c1cb4c59fcc5292648dac1d7c5aed4c0f067dfbe88873b8cdfe77404f4"
+    },
+    "asm-tree-9.8.jar": {
+      "url": "https://maven.neoforged.net/releases/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar",
+      "sha256": "14b7880cb7c85eed101e2710432fc3ffb83275532a6a894dc4c4095d49ad59f1"
+    },
+    "accesstransformers-8.0.4.jar": {
+      "url": "https://maven.neoforged.net/releases/net/minecraftforge/accesstransformers/8.0.4/accesstransformers-8.0.4.jar",
+      "sha256": "3225e2a513f658df686fe8b2ae5b4808525851a2c238ce65e38847cc4ffc6441"
+    },
+    "eventbus-6.0.5.jar": {
+      "url": "https://maven.neoforged.net/releases/net/minecraftforge/eventbus/6.0.5/eventbus-6.0.5.jar",
+      "sha256": "ae8bd4ea6b32509ace6dba904698b52e13d222625488c8291a05ab870e66c1dd"
+    },
+    "forgespi-7.0.1.jar": {
+      "url": "https://maven.neoforged.net/releases/net/minecraftforge/forgespi/7.0.1/forgespi-7.0.1.jar",
+      "sha256": "2298eaba25d066afd9b329de7f75e7bf78ef47f3045e6ecb0e40428d875e4b84"
+    },
+    "modlauncher-10.0.9.jar": {
+      "url": "https://maven.neoforged.net/releases/cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar",
+      "sha256": "a9b3dcde1434d02702a251ef1d0671dbc90250b349778e1c27151d86c2a4aa81"
+    },
+    "mergetool-1.1.5-api.jar": {
+      "url": "https://maven.neoforged.net/releases/net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar",
+      "sha256": "39d9a3d9277c1402b8e7b97f917ce278241cf1796312aec85b87f19a376dd99a"
+    },
+    "core-3.6.4.jar": {
+      "url": "https://maven.neoforged.net/releases/com/electronwill/night-config/core/3.6.4/core-3.6.4.jar",
+      "sha256": "1bc71c67b54ba9c8e5030b3ddaef7dee16ae43fee6850368f76b0cffef819700"
+    },
+    "mixin-0.8.5.jar": {
+      "url": "https://maven.neoforged.net/releases/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar",
+      "sha256": "ca15a907e4d1f6b38cefed51d7df96a83347dcfb0bc8ced53111519e991d887d"
+    },
+    "gson-2.10.jar": {
+      "url": "https://libraries.minecraft.net/com/google/code/gson/gson/2.10/gson-2.10.jar",
+      "sha256": "0cdd163ce3598a20fc04eee71b140b24f6f2a3b35f0a499dbbdd9852e83fbfaf"
+    },
+    "guava-31.1-jre.jar": {
+      "url": "https://libraries.minecraft.net/com/google/guava/guava/31.1-jre/guava-31.1-jre.jar",
+      "sha256": "a42edc9cab792e39fe39bb94f3fca655ed157ff87a8af78e1d6ba5b07c4a00ab"
+    },
+    "authlib-4.0.43.jar": {
+      "url": "https://libraries.minecraft.net/com/mojang/authlib/4.0.43/authlib-4.0.43.jar",
+      "sha256": "697043d19e0b84b04f011dbec1bec3d80c04d8c468e7e4c6b221c0183bc1c0ef"
+    },
+    "brigadier-1.1.8.jar": {
+      "url": "https://libraries.minecraft.net/com/mojang/brigadier/1.1.8/brigadier-1.1.8.jar",
+      "sha256": "cf65afa612fffbe4dc976115dac0312f48b9c84b3ddaf58bec8018a9454440d7"
+    },
+    "datafixerupper-6.0.8.jar": {
+      "url": "https://libraries.minecraft.net/com/mojang/datafixerupper/6.0.8/datafixerupper-6.0.8.jar",
+      "sha256": "6e38e9fc5404be7e45189aa14ca6058bc85df20d6760a212b6d48e666abf0fef"
+    },
+    "netty-buffer-4.1.82.Final.jar": {
+      "url": "https://libraries.minecraft.net/io/netty/netty-buffer/4.1.82.Final/netty-buffer-4.1.82.Final.jar",
+      "sha256": "a7ce7f6d8c1e82b044cd56765dab4338251596416de03b1f9a05d7402429c29d"
+    },
+    "netty-common-4.1.82.Final.jar": {
+      "url": "https://libraries.minecraft.net/io/netty/netty-common/4.1.82.Final/netty-common-4.1.82.Final.jar",
+      "sha256": "d5923db1cc68b26baf5368f1f76ec2c6100d12db8406c6de00eb6dbc08052550"
+    },
+    "fastutil-8.5.9.jar": {
+      "url": "https://libraries.minecraft.net/it/unimi/dsi/fastutil/8.5.9/fastutil-8.5.9.jar",
+      "sha256": "9578bf2a1700cf20d21746a2ee89e57ba1abbd37fa9feda68ff5e9a28473a7f9"
+    },
+    "commons-lang3-3.12.0.jar": {
+      "url": "https://libraries.minecraft.net/org/apache/commons/commons-lang3/3.12.0/commons-lang3-3.12.0.jar",
+      "sha256": "d919d904486c037f8d193412da0c92e22a9fa24230b9d67a57855c5c31c7e94e"
+    },
+    "joml-1.10.5.jar": {
+      "url": "https://libraries.minecraft.net/org/joml/joml/1.10.5/joml-1.10.5.jar",
+      "sha256": "cac9f22f83a7aa33eebda73c16ff5261e3cb4911b6bafcf4c79ea486099d0c9a"
+    },
+    "lwjgl-glfw-3.3.1.jar": {
+      "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-glfw/3.3.1/lwjgl-glfw-3.3.1.jar",
+      "sha256": "08bbc34eb752f863e37f83ab1c7b0c22f7cb26d0f8fb0a4a4a8c6028ac45b385"
+    },
+    "lwjgl-3.3.1.jar": {
+      "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl/3.3.1/lwjgl-3.3.1.jar",
+      "sha256": "cf83f90e32fb973ff5edfca4ef35f55ca51bb70a579b6a1f290744f552e8e484"
+    },
+    "slf4j-api-2.0.1.jar": {
+      "url": "https://libraries.minecraft.net/org/slf4j/slf4j-api/2.0.1/slf4j-api-2.0.1.jar",
+      "sha256": "b36b99b8d99ea7857554d9b25dfdbd1fb25378c926f7b9e0249983c99335b2c4"
+    },
+    "srgutils-0.5.10.jar": {
+      "url": "https://maven.minecraftforge.net/net/minecraftforge/srgutils/0.5.10/srgutils-0.5.10.jar",
+      "sha256": "46e73138a2718dc2a378c2a0ac71756ce627819729c462b81dd54a60fb97387a"
+    },
+    "mcp_config-1.20.1-20230612.114412.zip": {
+      "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp_config/1.20.1-20230612.114412/mcp_config-1.20.1-20230612.114412.zip",
+      "sha256": "f46d1050d8bed9046886b90a0d2fb80b4c6b5120fc35d32e5d37498dbe0a6d2a"
+    },
+    "fart106.jar": {
+      "url": "https://maven.minecraftforge.net/net/minecraftforge/ForgeAutoRenamingTool/1.0.6/ForgeAutoRenamingTool-1.0.6-all.jar",
+      "sha256": "2837f72a024dfe05895ebcac6de1ab98328846b19237e579f5bd51fbc44efc7b"
+    },
+    "lwjgl-opengl-3.3.1.jar": {
+      "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-opengl/3.3.1/lwjgl-opengl-3.3.1.jar",
+      "sha256": "e436d2144f3a36fff772fd64233316809b795f390defd4d55660fc686e7c2834"
+    },
+    "embeddium-0.3.31+mc1.20.1.jar": {
+      "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+    },
+    "maven-artifact-3.8.5.jar": {
+      "url": "https://repo.maven.apache.org/maven2/org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar",
+      "sha256": "91172bc294d6eab02fc9f45f4ea01fd0e418962d128cf489abea7b6957d988ee"
+    },
+    "create-1.20.1-6.0.8.jar": {
+      "sha256": "6fbb910c367dbce8e4fc7e5bf64b6edd4de980906ed00af8e47e4af843c0d9b0",
+      "url": "https://cdn.modrinth.com/data/LNytGWDc/versions/8amzvn9x/create-1.20.1-6.0.8.jar"
+    },
+    "colorwheel-forge-1.2.1+mc1.20.1.jar": {
+      "url": "https://cdn.modrinth.com/data/BzHgFoGz/versions/UGEPiYlo/colorwheel-forge-1.2.1%2Bmc1.20.1.jar",
+      "sha256": "fc422eab5263f65fc7f797621a19b2912bffb4e286b0341c4ccb4a07831e21c5"
+    },
+    "oculus-mc1.20.1-1.8.0.jar": {
+      "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
+    }
+  },
+  "targets": {
+    "forge120": [
+      "fmlcore-1.20.1-47.4.10.jar",
+      "fmlloader-1.20.1-47.4.10.jar",
+      "forge-1.20.1-47.4.10-universal.jar",
+      "javafmllanguage-1.20.1-47.4.10.jar",
+      "asm-commons-9.2.jar",
+      "asm-commons-9.6.jar",
+      "asm-tree-9.2.jar",
+      "asm-tree-9.6.jar",
+      "asm-9.2.jar",
+      "asm-9.6.jar",
+      "asm-9.8.jar",
+      "asm-commons-9.8.jar",
+      "asm-tree-9.8.jar",
+      "accesstransformers-8.0.4.jar",
+      "eventbus-6.0.5.jar",
+      "forgespi-7.0.1.jar",
+      "modlauncher-10.0.9.jar",
+      "mergetool-1.1.5-api.jar",
+      "core-3.6.4.jar",
+      "mixin-0.8.5.jar",
+      "gson-2.10.jar",
+      "guava-31.1-jre.jar",
+      "authlib-4.0.43.jar",
+      "brigadier-1.1.8.jar",
+      "datafixerupper-6.0.8.jar",
+      "netty-buffer-4.1.82.Final.jar",
+      "netty-common-4.1.82.Final.jar",
+      "fastutil-8.5.9.jar",
+      "commons-lang3-3.12.0.jar",
+      "joml-1.10.5.jar",
+      "lwjgl-glfw-3.3.1.jar",
+      "lwjgl-3.3.1.jar",
+      "slf4j-api-2.0.1.jar",
+      "lwjgl-opengl-3.3.1.jar",
+      "embeddium-0.3.31+mc1.20.1.jar",
+      "maven-artifact-3.8.5.jar",
+      "create-1.20.1-6.0.8.jar",
+      "colorwheel-forge-1.2.1+mc1.20.1.jar",
+      "oculus-mc1.20.1-1.8.0.jar"
+    ]
+  }
+}

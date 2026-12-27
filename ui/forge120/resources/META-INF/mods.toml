@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/yizexiaomu/Sightline/issues"
+clientSideOnly=true
+
+[[mods]]
+modId="sightline"
+version="1.0.1"
+displayName="Sightline"
+displayURL="https://github.com/yizexiaomu/Sightline"
+authors="Sightline contributors"
+description="Client-side culling for Minecraft 1.20.1 Forge. Reduce rendering work in large builds and Create factories. Press F8 to adjust visibility, distance and performance settings in game."
+displayTest="IGNORE_ALL_VERSION"
+
+[[dependencies.sightline]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.sightline]]
+modId="forge"
+mandatory=true
+versionRange="[47,48)"
+ordering="NONE"
+side="CLIENT"
